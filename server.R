@@ -1,9 +1,5 @@
 # packages to use
 library(dplyr)
-library(SWMPr)
-library(httr)
-library(XML)
-library(shinyBS)
 library(lubridate)
 library(plotly)
 library(DT)
